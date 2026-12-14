@@ -10,6 +10,10 @@
 
 ## [Unreleased]
 
+### 新增
+
+- Rust 宿主可通过 `layout_with_fallback_provider` 按需测量缺失的符号，并使用自己的 Unicode 回退字体绘制。
+
 ## [0.1.16] - 2026-11-16
 
 ### 变更
