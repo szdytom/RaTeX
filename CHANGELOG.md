@@ -15,6 +15,11 @@ section.
 
 - Rust hosts can use `layout_with_fallback_provider` to measure missing symbols on demand and draw them with their Unicode fallback font.
 
+### Fixed
+
+- Fixed a layout panic when negative spacing reduced the width of a
+  `\href` link below zero.
+
 ## [0.1.16] - 2026-11-16
 
 ### Changed
